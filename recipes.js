@@ -309,5 +309,71 @@ window.RECIPES = [
       "Cover and chill for at least 6 hours, ideally overnight.",
       "Sift *cocoa* over the top just before serving."
     ]
+  },
+
+  // ------------------------------ Pies -------------------------------
+
+  {
+    id: "toffee-apple-pie",
+    title: "Toffee apple pie",
+    category: "Pies",
+    image: "images/toffee-apple-pie.jpg",
+    source: { name: "Handle the Heat", url: "https://handletheheat.com/caramel-apple-streusel-pie/" },
+    ingredients: [
+      "# Crust",
+      { amount: 191, unit: "g", name: "plain flour" },
+      { amount: 25, unit: "g", name: "powdered sugar" },
+      { amount: 4, unit: "g", name: "fine salt" },
+      { amount: 142, unit: "g", name: "butter", note: "very cold" },
+      { amount: 75, unit: "g", name: "ice-cold water", note: "75–80 g" },
+      "# Toffee bits",
+      { amount: 90, unit: "g", name: "butter" },
+      { amount: 165, unit: "g", name: "brown sugar" },
+      { amount: 33, unit: "g", name: "water" },
+      { amount: 5, unit: "g", name: "fine salt" },
+      "# Filling",
+      { amount: 1260, unit: "g", name: "tart apples", note: "about 6 large; peeled, cored, sliced 3 mm" },
+      { amount: 30, unit: "g", name: "brown sugar" },
+      { amount: 25, unit: "g", name: "plain flour" },
+      { amount: 5, unit: "g", name: "cornstarch" },
+      { amount: 6, unit: "g", name: "cinnamon" },
+      { amount: 1, unit: "g", name: "nutmeg" },
+      { name: "salt", note: "a pinch" },
+      { amount: 15, unit: "g", name: "lemon juice" },
+      { amount: 10, unit: "g", name: "vanilla" },
+      { amount: 47, unit: "g", name: "heavy cream" },
+      { amount: 200, unit: "g", name: "Carnation caramel" },
+      { amount: 57, unit: "g", name: "butter", note: "for the pan" },
+      { name: "toffee bits", note: "most of them" },
+      "# Topping",
+      { amount: 75, unit: "g", name: "plain flour" },
+      { amount: 20, unit: "g", name: "granulated sugar" },
+      { amount: 50, unit: "g", name: "butter", note: "cold, in small pieces" },
+      { name: "toffee bits", note: "the rest" }
+    ],
+    steps: [
+      "# Crust (the day before)",
+      "Freeze the *butter* for 10 minutes, grate it coarsely and freeze for another 10 minutes.",
+      "Mix the *flour*, *powdered sugar* and *salt*. Toss in the butter and rub it down to pea-sized pieces.",
+      "Add the *water* gradually, until the dough holds together when pinched. Crumbly is fine.",
+      "Press it together on the counter, fold it over itself three times, flatten into a disc, wrap and chill for at least 6 hours, ideally overnight.",
+      "Rest for 5 minutes at room temperature, roll out to a 33 cm circle about 3 mm thick and line a deep 23 cm pie dish without stretching the dough.",
+      "Trim to a 2.5 cm overhang, fold it under and crimp. Prick the base and sides with a fork and freeze for 30 minutes, until very firm.",
+      "Line the crust with baking paper and fill it to the rim with weights. Bake at {220 °C} in the lower third of the oven for {14 minutes}.",
+      "Remove the paper and weights and bake for another {7 minutes}. Lower the oven to {190 °C}.",
+      "# Toffee bits",
+      "Line a tray with baking paper. Melt the *butter* with the *water* in a small heavy pan over medium heat.",
+      "Add the *brown sugar* and *salt* and whisk for a minute until smooth.",
+      "Cook on steady medium heat for about 10 minutes, stirring all the time, until smooth, glossy and deep golden brown (146–152 °C). If it splits, take it off the heat and whisk hard until smooth, then carry on.",
+      "Pour onto the tray, spread thin, leave about 20 minutes to harden, then break into small bits. This makes about 240 g.",
+      "# Filling",
+      "Mix the *apples*, *brown sugar*, *flour*, *cornstarch*, *cinnamon*, *nutmeg*, *salt*, *lemon juice*, *vanilla*, *cream* and *caramel* in a large bowl.",
+      "Melt the *butter* in a large heavy pan over medium-high heat, add the apple mixture and cook for about 8 minutes, stirring often, until the apples start to soften.",
+      "Stir in most of the *toffee bits* and pour into the crust.",
+      "# Topping and baking",
+      "Mix the *flour* and *sugar* and cut in the *butter* with a fork to coarse crumbs. Stir in the rest of the *toffee bits* and sprinkle over the apples.",
+      "Cover the crust edge with foil. Bake on a lined tray at {190 °C} for {35 minutes}, until the top is golden and the centre no longer looks wet.",
+      "Cool completely, then leave overnight in the fridge before slicing."
+    ]
   }
 ];
